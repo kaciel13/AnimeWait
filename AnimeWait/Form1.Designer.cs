@@ -33,10 +33,10 @@
             this.researchButton = new System.Windows.Forms.Button();
             this.addButton = new System.Windows.Forms.Button();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.urlBox = new System.Windows.Forms.TextBox();
             this.buttonSettings = new System.Windows.Forms.Button();
             this.tableList = new System.Windows.Forms.FlowLayoutPanel();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.gridTable.SuspendLayout();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -48,7 +48,7 @@
             this.gridTable.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 83.50516F));
             this.gridTable.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 16.49484F));
             this.gridTable.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 137F));
-            this.gridTable.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 136F));
+            this.gridTable.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 137F));
             this.gridTable.Controls.Add(this.researchButton, 2, 0);
             this.gridTable.Controls.Add(this.addButton, 1, 0);
             this.gridTable.Controls.Add(this.panel1, 0, 0);
@@ -70,7 +70,7 @@
             this.researchButton.FlatAppearance.BorderSize = 0;
             this.researchButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.researchButton.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.researchButton.Location = new System.Drawing.Point(861, 3);
+            this.researchButton.Location = new System.Drawing.Point(860, 3);
             this.researchButton.Name = "researchButton";
             this.researchButton.Size = new System.Drawing.Size(131, 60);
             this.researchButton.TabIndex = 2;
@@ -86,7 +86,7 @@
             this.addButton.FlatAppearance.BorderSize = 0;
             this.addButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.addButton.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.addButton.Location = new System.Drawing.Point(720, 3);
+            this.addButton.Location = new System.Drawing.Point(719, 3);
             this.addButton.Name = "addButton";
             this.addButton.Size = new System.Drawing.Size(135, 60);
             this.addButton.TabIndex = 1;
@@ -102,8 +102,18 @@
             this.panel1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panel1.Location = new System.Drawing.Point(3, 3);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(711, 60);
+            this.panel1.Size = new System.Drawing.Size(710, 60);
             this.panel1.TabIndex = 3;
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.BackgroundImage = global::AnimeWait.Properties.Resources.Logo;
+            this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pictureBox1.Location = new System.Drawing.Point(9, 7);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(42, 50);
+            this.pictureBox1.TabIndex = 1;
+            this.pictureBox1.TabStop = false;
             // 
             // urlBox
             // 
@@ -123,9 +133,9 @@
             this.buttonSettings.FlatAppearance.BorderSize = 0;
             this.buttonSettings.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.buttonSettings.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
-            this.buttonSettings.Location = new System.Drawing.Point(998, 3);
+            this.buttonSettings.Location = new System.Drawing.Point(997, 3);
             this.buttonSettings.Name = "buttonSettings";
-            this.buttonSettings.Size = new System.Drawing.Size(131, 60);
+            this.buttonSettings.Size = new System.Drawing.Size(132, 60);
             this.buttonSettings.TabIndex = 4;
             this.buttonSettings.Text = "Настройки";
             this.buttonSettings.UseVisualStyleBackColor = false;
@@ -134,24 +144,18 @@
             // tableList
             // 
             this.tableList.AutoScroll = true;
-            this.tableList.AutoSize = true;
+            this.tableList.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.tableList.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
+            this.tableList.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.tableList.CausesValidation = false;
+            this.tableList.Cursor = System.Windows.Forms.Cursors.Arrow;
             this.tableList.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tableList.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
             this.tableList.Location = new System.Drawing.Point(0, 66);
             this.tableList.Name = "tableList";
             this.tableList.Size = new System.Drawing.Size(1132, 502);
             this.tableList.TabIndex = 1;
-            // 
-            // pictureBox1
-            // 
-            this.pictureBox1.BackgroundImage = global::AnimeWait.Properties.Resources.Logo;
-            this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.pictureBox1.Location = new System.Drawing.Point(9, 7);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(42, 50);
-            this.pictureBox1.TabIndex = 1;
-            this.pictureBox1.TabStop = false;
+            this.tableList.WrapContents = false;
             // 
             // Form1
             // 
@@ -172,7 +176,6 @@
             this.panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
@@ -181,11 +184,11 @@
         private System.Windows.Forms.TableLayoutPanel gridTable;
         private System.Windows.Forms.Button addButton;
         private System.Windows.Forms.Button researchButton;
-        private System.Windows.Forms.FlowLayoutPanel tableList;
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.TextBox urlBox;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Button buttonSettings;
+        private System.Windows.Forms.FlowLayoutPanel tableList;
     }
 }
 
