@@ -41,30 +41,6 @@
             this.gridTable.SuspendLayout();
             this.SuspendLayout();
             // 
-            // tableList
-            // 
-
-            //
-            // gridTable
-            // 
-            this.gridTable.ColumnCount = 4;
-            this.gridTable.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 83.50516F));
-            this.gridTable.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 16.49484F));
-            this.gridTable.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 137F));
-            this.gridTable.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 137F));
-            this.gridTable.Controls.Add(this.researchButton, 2, 0);
-            this.gridTable.Controls.Add(this.addButton, 1, 0);
-            this.gridTable.Controls.Add(this.panel1, 0, 0);
-            this.gridTable.Controls.Add(this.buttonSettings, 3, 0);
-            this.gridTable.Dock = System.Windows.Forms.DockStyle.Top;
-            this.gridTable.Location = new System.Drawing.Point(0, 0);
-            this.gridTable.Name = "gridTable";
-            this.gridTable.RowCount = 1;
-            this.gridTable.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 8.274648F));
-            this.gridTable.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 91.72535F));
-            this.gridTable.Size = new System.Drawing.Size(1132, 66);
-            this.gridTable.TabIndex = 0;
-            // 
             // urlBox
             // 
             this.urlBox.Animated = true;
