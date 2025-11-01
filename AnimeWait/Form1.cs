@@ -50,13 +50,15 @@ namespace AnimeWait
                 WindowState = FormWindowState.Normal;
 
             };
-            
-            _timer = new Timer { Interval = 10_800_000};
+
+            _timer = new Timer { Interval = 10_800_000 };
             _timer.Tick += Timer_Tick;
 
             ShowInTaskbar = false;
             WindowState = FormWindowState.Minimized;
 
+
+            
 
 
         }
@@ -282,7 +284,15 @@ namespace AnimeWait
         {
             foreach (ongoinRow row in tableList.Controls)
             {
-                row.Size = new Size(Width - 20, 50);
+                
+                if (tableList.VerticalScroll.Visible == true)
+                {
+                    row.Size = new Size(Width - 40, 50);
+                }
+                else
+                {
+                    row.Size = new Size(Width - 20, 50);
+                }
             }
 
             if (this.WindowState == FormWindowState.Minimized)
@@ -290,6 +300,8 @@ namespace AnimeWait
                 _timer.Start();
                 Hide();
             }
+
+           
            
         }
 
