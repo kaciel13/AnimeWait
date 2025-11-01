@@ -8,6 +8,7 @@ using System.Security.Cryptography.X509Certificates;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Guna.UI2.WinForms;
 using HtmlAgilityPack;
 namespace AnimeWait
 {
@@ -23,11 +24,12 @@ namespace AnimeWait
 
         private void deleteButton_Click(object sender, EventArgs e)
         {
-            var button = (Button)sender;
+            var button = (Guna2Button)sender;
             var parent = button.Parent; // Узнаем родителя кнопки 
             var grParent = parent.Parent; // Узнаюм родителя родителя кнопки, чтобы через него удалить родителя кнопки
             var grgrParent = grParent.Parent;
-            grgrParent.Controls.Remove(grParent);
+            var grgrgrParent = grgrParent.Parent;
+            grgrgrParent.Controls.Remove(grgrParent);
             button.Dispose();
         }
 
@@ -36,19 +38,9 @@ namespace AnimeWait
             System.Diagnostics.Process.Start(link);
         }
 
-        private void tableLayoutPanel1_Paint(object sender, PaintEventArgs e)
-        {
 
-        }
 
-        private void deleteButton_Click_1(object sender, EventArgs e)
-        {
-            var button = (TableLayoutPanel)sender;
-            var parent = button.Parent; // Узнаем родителя кнопки 
-            var grParent = parent.Parent; // Узнаюм родителя родителя кнопки, чтобы через него удалить родителя кнопки
-            var grgrParent = grParent.Parent;
-            grgrParent.Controls.Remove(grParent);
-            button.Dispose();
-        }
+
+
     }
 }
