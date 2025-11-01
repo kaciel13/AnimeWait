@@ -29,7 +29,6 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
-
             this.tableList = new System.Windows.Forms.FlowLayoutPanel();
             this.urlBox = new Guna.UI2.WinForms.Guna2TextBox();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
@@ -40,6 +39,23 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.gridTable.SuspendLayout();
             this.SuspendLayout();
+            // 
+            // tableList
+            // 
+            this.tableList.AutoScroll = true;
+            this.tableList.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.tableList.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(20)))), ((int)(((byte)(24)))), ((int)(((byte)(29)))));
+            this.tableList.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.tableList.CausesValidation = false;
+            this.tableList.Cursor = System.Windows.Forms.Cursors.Arrow;
+            this.tableList.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tableList.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
+            this.tableList.Location = new System.Drawing.Point(0, 98);
+            this.tableList.Name = "tableList";
+            this.tableList.Padding = new System.Windows.Forms.Padding(8);
+            this.tableList.Size = new System.Drawing.Size(1132, 470);
+            this.tableList.TabIndex = 1;
+            this.tableList.WrapContents = false;
             // 
             // urlBox
             // 
@@ -166,20 +182,6 @@
             this.gridTable.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
             this.gridTable.Size = new System.Drawing.Size(1132, 98);
             this.gridTable.TabIndex = 0;
-
-            this.tableList.AutoScroll = true;
-            this.tableList.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.tableList.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
-            this.tableList.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.tableList.CausesValidation = false;
-            this.tableList.Cursor = System.Windows.Forms.Cursors.Arrow;
-            this.tableList.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tableList.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
-            this.tableList.Location = new System.Drawing.Point(0, 66);
-            this.tableList.Name = "tableList";
-            this.tableList.Size = new System.Drawing.Size(1132, 502);
-            this.tableList.TabIndex = 1;
-            this.tableList.WrapContents = false;
             // 
             // Form1
             // 
@@ -198,6 +200,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.gridTable.ResumeLayout(false);
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
