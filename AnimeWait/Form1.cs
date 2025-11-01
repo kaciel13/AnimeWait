@@ -16,7 +16,7 @@ namespace AnimeWait
         Color ongoind_color = Color.FromArgb(66, 135, 245);
         Color release_color = Color.FromArgb(66, 245, 102);
         Color anons_color = Color.FromArgb(236, 245, 66);
-    
+        int rowWidth = 120;
         
         private NotifyIcon _tray;
         private Timer _timer;
@@ -129,7 +129,7 @@ namespace AnimeWait
                     ongoingRow.countPart.Text = info[2];
                     ongoingRow.status.Text = info[3];
                     StatusChangeColor(ongoingRow);
-                    ongoingRow.Size = new Size(Width - 20, 50);
+                    ongoingRow.Size = new Size(Width - 36, rowWidth);
                     tableList.Controls.Add(ongoingRow);
 
 
@@ -232,9 +232,9 @@ namespace AnimeWait
                 ongoingRow.link = link;
                 ongoingRow.urlTitle.Text = ongoing_info.Title;
                 ongoingRow.status.Text = ongoing_info.Status;
-                ongoingRow.countPart.Text = "Эпизоды:" + ongoing_info.Episodes;
+                ongoingRow.countPart.Text = ongoing_info.Episodes;
                 StatusChangeColor(ongoingRow);
-                ongoingRow.Size = new Size(Width - 20, 50);
+                ongoingRow.Size = new Size(Width - 36, rowWidth);
                 tableList.Controls.Add(ongoingRow);
 
             }
@@ -287,11 +287,11 @@ namespace AnimeWait
                 
                 if (tableList.VerticalScroll.Visible == true)
                 {
-                    row.Size = new Size(Width - 40, 50);
+                    row.Size = new Size(Width - 56, rowWidth);
                 }
                 else
                 {
-                    row.Size = new Size(Width - 20, 50);
+                    row.Size = new Size(Width - 36, rowWidth);
                 }
             }
 
@@ -347,7 +347,7 @@ namespace AnimeWait
                 if (!ongoinRow.countPart.Text.Contains(new_info.Episodes))
                 {
 
-                    ongoinRow.countPart.Text = "Эпизоды: " + new_info.Episodes;
+                    ongoinRow.countPart.Text = new_info.Episodes;
 
                 }
 
