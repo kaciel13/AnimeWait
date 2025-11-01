@@ -49,6 +49,7 @@
             this.tableList.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
             this.tableList.Location = new System.Drawing.Point(0, 98);
             this.tableList.Name = "tableList";
+            this.tableList.Padding = new System.Windows.Forms.Padding(8);
             this.tableList.Size = new System.Drawing.Size(1132, 470);
             this.tableList.TabIndex = 1;
             // 
