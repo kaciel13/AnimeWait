@@ -33,6 +33,9 @@ namespace AnimeWait
                 MessageBox.Show(ex.Message);
             }
 
+            Updater updater = new Updater();
+            updater.CheckAndUpdate();
+
             _tray = new NotifyIcon
             {
 
